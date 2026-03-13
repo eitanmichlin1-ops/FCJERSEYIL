@@ -1,0 +1,1085 @@
+<!DOCTYPE html>
+
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FCJERSEYIL — חולצות כדורגל</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1643c4;--blue2:#0d2f99;--blue3:#0a1f6b;--red:#e02020;--gold:#f5c330;--white:#fff;--off:#f7f8fc;--border:#e4e8f5;--text:#111827;--muted:#6b7a9a;--light:#eff2fb;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'Heebo',sans-serif;background:var(--white);color:var(--text);direction:rtl;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}button{font-family:'Heebo',sans-serif;}
+
+.war-bar{background:linear-gradient(90deg,#7f1d1d,#991b1b);color:#fff;text-align:center;padding:8px 16px;font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px;}
+.ann{background:var(–blue3);color:#fff;overflow:hidden;}
+.ann-track{display:flex;animation:mq 28s linear infinite;width:max-content;}
+@keyframes mq{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.ann-item{white-space:nowrap;padding:8px 36px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px;}
+.ann-item b{color:var(–gold);}
+
+/* HEADER */
+header{background:#fff;border-bottom:1.5px solid var(–border);position:sticky;top:0;z-index:300;box-shadow:0 2px 16px rgba(22,67,196,.06);}
+.hdr{max-width:1320px;margin:0 auto;padding:0 20px;display:flex;align-items:center;height:62px;gap:8px;}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;flex-shrink:0;}
+.logo-img{width:40px;height:40px;border-radius:50%;overflow:hidden;border:2px solid var(–blue);object-fit:cover;}
+.logo-name{font-size:17px;font-weight:900;color:var(–blue3);letter-spacing:-.5px;}
+.logo-name em{color:var(–blue);font-style:normal;}
+.main-nav{display:flex;align-items:center;gap:1px;margin-right:auto;}
+.ni{position:relative;}
+.nb{background:none;border:none;cursor:pointer;padding:7px 10px;font-size:12.5px;font-weight:700;color:var(–muted);border-radius:7px;transition:all .15s;display:flex;align-items:center;gap:3px;white-space:nowrap;}
+.nb:hover{color:var(–blue);background:var(–light);}
+.nb .ch{font-size:8px;transition:transform .2s;}
+.ni:hover .ch{transform:rotate(180deg);}
+.nd{position:absolute;top:calc(100%+4px);right:0;background:#fff;border:1.5px solid var(–border);border-radius:12px;min-width:190px;box-shadow:0 12px 40px rgba(0,0,0,.1);z-index:400;opacity:0;pointer-events:none;transform:translateY(-6px);transition:all .2s;padding:5px;}
+.ni:hover .nd{opacity:1;pointer-events:all;transform:translateY(0);}
+.ddi{display:flex;align-items:center;gap:9px;padding:9px 12px;font-size:13px;font-weight:600;cursor:pointer;transition:background .12s;border-radius:7px;}
+.ddi:hover{background:var(–light);color:var(–blue);}
+.ddi .ic{font-size:15px;width:20px;text-align:center;}
+.hdr-r{display:flex;align-items:center;gap:7px;}
+.hb{background:none;border:1.5px solid var(–border);border-radius:8px;padding:6px 11px;cursor:pointer;font-size:12.5px;font-weight:700;color:var(–text);transition:all .15s;display:flex;align-items:center;gap:5px;}
+.hb:hover{border-color:var(–blue);color:var(–blue);}
+.cart-hb{background:var(–blue);border-color:var(–blue);color:#fff;position:relative;}
+.cart-hb:hover{background:var(–blue2);}
+.cbadge{background:var(–red);color:#fff;width:17px;height:17px;border-radius:50%;font-size:9px;font-weight:900;display:flex;align-items:center;justify-content:center;position:absolute;top:-7px;right:-7px;}
+.mob-btn{display:none;background:none;border:1.5px solid var(–border);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:17px;align-items:center;}
+
+/* MOBILE NAV */
+.mob-nav{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:500;}
+.mob-nav.open{display:block;}
+.mob-inner{position:absolute;top:0;right:0;width:280px;height:100%;background:#fff;overflow-y:auto;padding:16px;box-shadow:-8px 0 32px rgba(0,0,0,.12);}
+.mob-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;padding-bottom:12px;border-bottom:1.5px solid var(–border);}
+.mob-x{background:none;border:none;font-size:20px;cursor:pointer;color:var(–muted);}
+.ms{margin-bottom:12px;}
+.mst{font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(–muted);margin-bottom:7px;padding-bottom:4px;border-bottom:1px solid var(–border);}
+.ml{display:flex;align-items:center;gap:8px;padding:8px 9px;border-radius:7px;font-size:13px;font-weight:700;cursor:pointer;transition:background .12s;}
+.ml:hover{background:var(–light);color:var(–blue);}
+.ml .mi{font-size:15px;width:20px;text-align:center;}
+
+/* PAGES */
+.page{display:none;}
+.page.on{display:block;animation:pgIn .3s ease both;}
+@keyframes pgIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(–blue3),var(–blue) 55%,#2558e8);min-height:440px;display:flex;align-items:center;position:relative;overflow:hidden;}
+.hero::before{content:’’;position:absolute;inset:0;background:radial-gradient(circle at 20% 50%,rgba(255,255,255,.06),transparent 50%),radial-gradient(circle at 80% 20%,rgba(255,255,255,.04),transparent 40%);}
+.hgrid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:50px 50px;}
+.hero-inner{position:relative;max-width:1320px;margin:0 auto;padding:60px 24px;display:flex;align-items:center;gap:36px;width:100%;}
+.hero-text{flex:1;}
+.hpill{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:11px;font-weight:800;letter-spacing:1.5px;padding:4px 12px;border-radius:100px;margin-bottom:14px;}
+.hero h1{font-size:clamp(32px,5vw,64px);font-weight:900;color:#fff;line-height:1.0;letter-spacing:-2px;margin-bottom:11px;}
+.hero h1 em{color:var(–gold);font-style:normal;}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.75);max-width:390px;line-height:1.75;margin-bottom:22px;}
+.hero-ctas{display:flex;gap:9px;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:11px 20px;font-family:‘Heebo’,sans-serif;font-size:13.5px;font-weight:800;border-radius:9px;cursor:pointer;transition:all .2s;border:none;}
+.btn-white{background:#fff;color:var(–blue);}
+.btn-white:hover{background:#f0f4ff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);}
+.btn-blue{background:var(–blue);color:#fff;}
+.btn-blue:hover{background:var(–blue2);}
+.btn-gold{background:var(–gold);color:#111;}
+.btn-gold:hover{background:#e0b020;}
+.hero-logo{flex:0 0 200px;display:flex;justify-content:center;}
+.hlc{width:175px;height:175px;border-radius:50%;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.25);overflow:hidden;}
+.hlc img{width:100%;height:100%;object-fit:cover;}
+.hstats{display:flex;gap:24px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);}
+.hstat strong{display:block;font-size:22px;font-weight:900;color:var(–gold);line-height:1;}
+.hstat span{font-size:11px;color:rgba(255,255,255,.6);margin-top:2px;display:block;}
+
+/* TRUST */
+.trust{border-bottom:1.5px solid var(–border);}
+.trust-inner{max-width:1320px;margin:0 auto;padding:12px 24px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;}
+.ti{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;}
+
+/* SECTIONS */
+.sec{max-width:1320px;margin:0 auto;padding:48px 24px;}
+.sec-lbl{font-size:10px;font-weight:900;letter-spacing:3px;text-transform:uppercase;color:var(–blue);margin-bottom:6px;}
+.sec-title{font-size:clamp(20px,2.8vw,32px);font-weight:900;letter-spacing:-1px;}
+.sec-row{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:22px;}
+.va{font-size:13px;font-weight:800;color:var(–blue);cursor:pointer;}
+.va:hover{text-decoration:underline;}
+
+/* ── TEAM CARDS (image bg) ── */
+.teams-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px;}
+.team-card{position:relative;border-radius:13px;overflow:hidden;cursor:pointer;aspect-ratio:3/4;transition:transform .25s,box-shadow .25s;background:#111;}
+.team-card:hover{transform:translateY(-4px);box-shadow:0 14px 40px rgba(0,0,0,.18);}
+.tc-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.team-card:hover .tc-img{transform:scale(1.06);}
+.tc-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:58px;}
+.tc-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.1) 50%,transparent 100%);}
+.tc-info{position:absolute;bottom:0;left:0;right:0;padding:13px 14px;}
+.tc-name{font-size:14px;font-weight:900;color:#fff;line-height:1.2;}
+.tc-price{font-size:12px;color:rgba(255,255,255,.65);margin-top:2px;}
+.tc-tag{display:inline-block;background:var(–gold);color:#111;font-size:9px;font-weight:900;padding:2px 7px;border-radius:4px;margin-bottom:4px;}
+
+/* ── CATEGORY SECTION HEADER ── */
+.cat-sec{margin-bottom:40px;}
+.cat-sec-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid var(–border);}
+.cat-sec-left{display:flex;align-items:center;gap:12px;}
+.cat-sec-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;}
+.cat-sec-name{font-size:18px;font-weight:900;color:var(–text);}
+.cat-sec-sub{font-size:12px;color:var(–muted);margin-top:1px;}
+
+/* ── HOME CAT CARDS (no image, just color) ── */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+.cat-card{position:relative;border-radius:13px;overflow:hidden;cursor:pointer;aspect-ratio:4/5;transition:transform .25s,box-shadow .25s;}
+.cat-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(22,67,196,.15);}
+.cc-bg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:56px;transition:transform .5s;}
+.cat-card:hover .cc-bg{transform:scale(1.06);}
+.cc-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.82),rgba(0,0,0,.1) 50%,transparent);}
+.cc-info{position:absolute;bottom:0;left:0;right:0;padding:13px 14px;}
+.cc-name{font-size:14px;font-weight:900;color:#fff;line-height:1.2;}
+.cc-sub{font-size:11px;color:rgba(255,255,255,.6);margin-top:2px;}
+
+/* ── PRODUCT CARDS ── */
+.prods-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:13px;}
+.pcard{background:#fff;border:1.5px solid var(–border);border-radius:12px;overflow:hidden;cursor:pointer;transition:all .22s;position:relative;}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(22,67,196,.12);border-color:var(–blue);}
+.pcard-img{aspect-ratio:3/4;overflow:hidden;background:var(–off);position:relative;}
+.pimg{width:100%;height:100%;object-fit:cover;transition:transform .5s;display:block;}
+.pcard:hover .pimg{transform:scale(1.07);}
+.pemoji{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:62px;}
+.pov{position:absolute;inset:0;background:rgba(10,31,107,.55);display:flex;align-items:flex-end;padding:11px;opacity:0;transition:opacity .22s;}
+.pcard:hover .pov{opacity:1;}
+.qadd{width:100%;background:var(–gold);color:#111;border:none;padding:10px;border-radius:7px;font-family:‘Heebo’,sans-serif;font-size:12.5px;font-weight:900;cursor:pointer;}
+.qadd:hover{background:#e0b020;}
+.pbadge{position:absolute;top:8px;right:8px;padding:2px 8px;font-size:9.5px;font-weight:900;border-radius:4px;z-index:2;}
+.pb-new{background:var(–blue);color:#fff;}
+.pb-retro{background:#7c3aed;color:#fff;}
+.pb-sale{background:var(–red);color:#fff;}
+.pb-special{background:var(–gold);color:#111;}
+.pinfo{padding:10px 11px 12px;}
+.pname{font-size:12.5px;font-weight:700;color:var(–text);line-height:1.4;margin-bottom:5px;}
+.pprice{font-size:17px;font-weight:900;color:var(–blue);}
+
+/* COLLECTION PAGE */
+.coll-hero{background:linear-gradient(135deg,var(–blue3),var(–blue));padding:36px 24px;color:#fff;}
+.coll-inner{max-width:1320px;margin:0 auto;}
+.breadcrumb{font-size:12px;color:rgba(255,255,255,.55);margin-bottom:7px;cursor:pointer;}
+.breadcrumb span{color:rgba(255,255,255,.9);}
+.coll-title-txt{font-size:clamp(22px,4vw,44px);font-weight:900;letter-spacing:-1.5px;}
+.coll-desc-txt{font-size:14px;color:rgba(255,255,255,.65);margin-top:6px;}
+.coll-cnt{font-size:12px;color:rgba(255,255,255,.4);margin-top:4px;}
+.coll-body{max-width:1320px;margin:0 auto;padding:28px 24px;}
+
+/* LEAGUE PAGE - teams grid + products below */
+.league-page{max-width:1320px;margin:0 auto;padding:28px 24px;}
+.lp-teams{margin-bottom:36px;}
+.lp-teams-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+.lp-team-btn{background:#fff;border:1.5px solid var(–border);border-radius:11px;overflow:hidden;cursor:pointer;transition:all .2s;position:relative;}
+.lp-team-btn:hover{border-color:var(–blue);box-shadow:0 6px 20px rgba(22,67,196,.12);transform:translateY(-2px);}
+.lp-team-btn.active{border-color:var(–blue);background:var(–light);}
+.lp-tb-img{width:100%;aspect-ratio:1/1;overflow:hidden;background:var(–off);display:flex;align-items:center;justify-content:center;}
+.lp-tb-img img{width:100%;height:100%;object-fit:cover;}
+.lp-tb-img .tbemoji{font-size:38px;}
+.lp-tb-name{font-size:11.5px;font-weight:800;text-align:center;padding:7px 4px;color:var(–text);line-height:1.3;}
+.lp-prods{margin-top:8px;}
+.lp-prods-title{font-size:16px;font-weight:900;margin-bottom:16px;color:var(–text);}
+
+/* PRODUCT PAGE */
+.prod-page{max-width:1320px;margin:0 auto;padding:32px 24px;}
+.prod-bc{font-size:13px;color:var(–muted);margin-bottom:22px;cursor:pointer;}
+.prod-bc span{color:var(–text);font-weight:700;}
+.prod-layout{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:start;}
+.prod-gal{position:sticky;top:78px;}
+.prod-main-img{border-radius:15px;overflow:hidden;background:var(–off);aspect-ratio:3/4;margin-bottom:9px;}
+.prod-main-img img{width:100%;height:100%;object-fit:cover;}
+.pemoji-lg{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:110px;}
+.prod-info-badges{display:flex;gap:7px;margin-bottom:11px;}
+.pib{padding:3px 11px;border-radius:100px;font-size:11px;font-weight:800;}
+.pib-blue{background:var(–light);color:var(–blue);}
+.pib-retro{background:#ede9fe;color:#6d28d9;}
+.pib-gold{background:#fef9c3;color:#92400e;}
+.prod-name{font-size:clamp(19px,2.6vw,28px);font-weight:900;letter-spacing:-1px;line-height:1.15;margin-bottom:12px;}
+.price-block{display:flex;align-items:center;gap:11px;margin-bottom:16px;padding:12px 16px;background:var(–light);border-radius:11px;border:1.5px solid var(–border);}
+.price-now{font-size:28px;font-weight:900;color:var(–blue);}
+.price-info{font-size:11.5px;color:var(–muted);}
+.szl{font-size:13px;font-weight:800;margin-bottom:8px;}
+.szbtns{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px;}
+.sz{width:48px;height:40px;border-radius:8px;border:2px solid var(–border);background:#fff;font-family:‘Heebo’,sans-serif;font-size:13px;font-weight:800;cursor:pointer;transition:all .14s;}
+.sz:hover{border-color:var(–blue);color:var(–blue);}
+.sz.on{background:var(–blue);border-color:var(–blue);color:#fff;}
+.prod-feats{margin-bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:6px;}
+.pf{display:flex;align-items:center;gap:7px;font-size:12px;color:var(–muted);background:var(–off);padding:9px 11px;border-radius:8px;}
+.cta-stack{display:flex;flex-direction:column;gap:8px;}
+.btn-wa{width:100%;padding:12px;font-size:13.5px;border-radius:9px;background:#25d366;color:#fff;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;font-family:‘Heebo’,sans-serif;font-weight:800;transition:background .2s;}
+.btn-wa:hover{background:#1fbb59;}
+.war-note{margin-top:12px;padding:10px 13px;background:#fef2f2;border-radius:9px;font-size:12px;color:#991b1b;display:flex;gap:7px;align-items:flex-start;line-height:1.6;}
+
+/* CART */
+.cart-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:600;opacity:0;pointer-events:none;transition:opacity .3s;backdrop-filter:blur(2px);}
+.cart-bg.on{opacity:1;pointer-events:all;}
+.cart-dr{position:fixed;top:0;left:0;bottom:0;width:395px;max-width:100vw;background:#fff;z-index:601;transform:translateX(-110%);transition:transform .35s cubic-bezier(.25,.46,.45,.94);display:flex;flex-direction:column;}
+.cart-dr.on{transform:translateX(0);}
+.cart-hdr{padding:17px 20px;border-bottom:1.5px solid var(–border);display:flex;align-items:center;justify-content:space-between;}
+.cart-hdr-l{display:flex;align-items:center;gap:9px;}
+.cart-ico{width:34px;height:34px;background:var(–light);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;}
+.cart-hdr-t h3{font-size:15px;font-weight:900;}
+.cart-hdr-t span{font-size:11px;color:var(–muted);}
+.cart-xbtn{width:30px;height:30px;border-radius:7px;background:var(–off);border:none;cursor:pointer;font-size:16px;color:var(–muted);display:flex;align-items:center;justify-content:center;transition:all .14s;}
+.cart-xbtn:hover{background:var(–border);}
+.cart-list{flex:1;overflow-y:auto;padding:12px 20px;}
+.cart-list::-webkit-scrollbar{width:3px;}
+.cart-list::-webkit-scrollbar-thumb{background:var(–border);border-radius:4px;}
+.ces{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:11px;padding:36px 0;text-align:center;}
+.ces-ic{width:66px;height:66px;background:var(–light);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;}
+.citem{display:flex;gap:11px;padding:13px 0;border-bottom:1.5px solid var(–border);}
+.citem:last-child{border-bottom:none;}
+.citem-img{width:66px;height:76px;border-radius:9px;overflow:hidden;background:var(–off);flex-shrink:0;border:1.5px solid var(–border);}
+.citem-img img,.citem-img .cemoji{width:100%;height:100%;object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:24px;}
+.citem-body{flex:1;min-width:0;}
+.citem-name{font-size:12.5px;font-weight:800;margin-bottom:2px;line-height:1.3;}
+.citem-sz{font-size:11px;color:var(–muted);margin-bottom:8px;}
+.citem-bot{display:flex;align-items:center;justify-content:space-between;}
+.citem-price{font-size:15px;font-weight:900;color:var(–blue);}
+.citem-ctrl{display:flex;align-items:center;gap:4px;}
+.qb{width:26px;height:26px;border-radius:6px;border:1.5px solid var(–border);background:#fff;font-size:14px;font-weight:900;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .14s;}
+.qb:hover{background:var(–blue);border-color:var(–blue);color:#fff;}
+.qn{font-size:13px;font-weight:800;min-width:18px;text-align:center;}
+.delbtn{width:26px;height:26px;border-radius:6px;border:none;background:var(–off);cursor:pointer;font-size:12px;display:flex;align-items:center;justify-content:center;transition:all .14s;color:var(–muted);}
+.delbtn:hover{background:#fee2e2;color:var(–red);}
+.cart-ftr{padding:15px 20px;background:var(–off);border-top:1.5px solid var(–border);}
+.cfrows{background:#fff;border-radius:11px;padding:12px 14px;margin-bottom:11px;border:1.5px solid var(–border);}
+.cfrow{display:flex;justify-content:space-between;font-size:13px;color:var(–muted);padding:4px 0;}
+.cfrow.total{padding-top:8px;margin-top:5px;border-top:1.5px solid var(–border);font-size:16px;font-weight:900;color:var(–text);}
+.cfrow.total span:last-child{color:var(–blue);}
+.cfnote{font-size:11px;color:var(–muted);text-align:center;margin-top:8px;display:flex;align-items:center;justify-content:center;gap:4px;}
+
+/* SIZE MODAL */
+.sz-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:700;display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s;backdrop-filter:blur(2px);}
+.sz-bg.on{opacity:1;pointer-events:all;}
+.sz-modal{background:#fff;width:100%;max-width:450px;border-radius:19px 19px 0 0;padding:24px 20px 28px;transform:translateY(40px);transition:transform .3s cubic-bezier(.25,.46,.45,.94);}
+.sz-bg.on .sz-modal{transform:translateY(0);}
+.sm-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px;}
+.sm-top h3{font-size:16px;font-weight:900;}
+.sm-x{background:var(–off);border:none;border-radius:7px;width:30px;height:30px;cursor:pointer;font-size:16px;color:var(–muted);display:flex;align-items:center;justify-content:center;}
+.sm-sub{font-size:13px;color:var(–muted);margin-bottom:16px;}
+.sm-szs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
+
+/* CONTACT */
+.contact-hero{background:linear-gradient(135deg,var(–blue3),var(–blue));padding:48px 24px;text-align:center;color:#fff;}
+.contact-body{max-width:560px;margin:0 auto;padding:40px 24px;}
+.ccard{background:#fff;border:1.5px solid var(–border);border-radius:13px;padding:18px;margin-bottom:12px;display:flex;align-items:center;gap:12px;cursor:pointer;transition:all .18s;text-decoration:none;}
+.ccard:hover{border-color:var(–blue);box-shadow:0 6px 20px rgba(22,67,196,.1);}
+.ccard-ic{width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;}
+.ccard-t h4{font-size:14.5px;font-weight:800;color:var(–text);margin-bottom:2px;}
+.ccard-t p{font-size:12px;color:var(–muted);}
+.ccard-arr{margin-right:auto;color:var(–muted);}
+
+/* FAQ */
+.faq-wrap{max-width:700px;margin:0 auto;padding:48px 24px;}
+.faq-item{border-bottom:1.5px solid var(–border);}
+.faq-q{width:100%;background:none;border:none;font-family:‘Heebo’,sans-serif;font-size:14.5px;font-weight:800;padding:17px 0;text-align:right;cursor:pointer;display:flex;justify-content:space-between;align-items:center;color:var(–text);}
+.faq-q .fc{color:var(–blue);font-size:13px;transition:transform .3s;flex-shrink:0;margin-right:7px;}
+.faq-item.open .fc{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .2s;font-size:13.5px;color:var(–muted);line-height:1.8;}
+.faq-item.open .faq-a{max-height:200px;padding-bottom:15px;}
+
+/* FOOTER */
+footer{background:var(–blue3);color:#fff;padding:52px 24px 24px;}
+.footer-inner{max-width:1320px;margin:0 auto;}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:36px;}
+.flogo{font-size:19px;font-weight:900;margin-bottom:9px;}
+.fdesc{font-size:12.5px;color:rgba(255,255,255,.45);line-height:1.85;max-width:210px;margin-bottom:14px;}
+.fsoc{display:flex;gap:8px;}
+.fsb{width:35px;height:35px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;color:rgba(255,255,255,.55);transition:all .18s;text-decoration:none;}
+.fsb:hover{background:rgba(255,255,255,.13);color:#fff;}
+.fc4 h4{font-size:9.5px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:12px;}
+.flinks{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.flinks li a{color:rgba(255,255,255,.5);font-size:12.5px;cursor:pointer;transition:color .14s;}
+.flinks li a:hover{color:#fff;}
+.fbot{border-top:1px solid rgba(255,255,255,.08);padding-top:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.fcopy{font-size:11px;color:rgba(255,255,255,.27);}
+.fpay{display:flex;gap:5px;flex-wrap:wrap;}
+.fpb{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:2px 8px;border-radius:4px;font-size:10px;font-weight:800;color:rgba(255,255,255,.36);}
+.wa{position:fixed;bottom:22px;left:22px;background:#25d366;color:#fff;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 4px 18px rgba(37,211,102,.45);cursor:pointer;z-index:299;transition:transform .2s;text-decoration:none;}
+.wa:hover{transform:scale(1.1);}
+.toast{position:fixed;bottom:22px;right:22px;background:var(–blue3);color:#fff;padding:11px 16px;border-radius:10px;font-size:13px;font-weight:700;z-index:800;transform:translateY(80px);opacity:0;transition:all .32s;pointer-events:none;display:flex;align-items:center;gap:8px;box-shadow:0 6px 22px rgba(10,31,107,.3);max-width:280px;}
+.toast.on{transform:translateY(0);opacity:1;}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+.cat-grid{grid-template-columns:repeat(3,1fr);}
+.teams-grid{grid-template-columns:repeat(3,1fr);}
+.lp-teams-grid{grid-template-columns:repeat(4,1fr);}
+.fg{grid-template-columns:1fr 1fr;gap:24px;}
+}
+@media(max-width:768px){
+.main-nav{display:none;}.mob-btn{display:flex;}
+.hero-logo{display:none;}.hero-inner{padding:40px 16px;}
+.hstats{gap:12px;flex-wrap:wrap;}
+.sec{padding:36px 16px;}
+.cat-grid{grid-template-columns:repeat(2,1fr);}
+.teams-grid{grid-template-columns:repeat(2,1fr);}
+.lp-teams-grid{grid-template-columns:repeat(3,1fr);}
+.prod-layout{grid-template-columns:1fr;}.prod-gal{position:static;}
+.prod-feats{grid-template-columns:1fr;}
+.fg{grid-template-columns:1fr;gap:20px;}
+.coll-body{padding:20px 16px;}.contact-body{padding:28px 16px;}
+.faq-wrap{padding:36px 16px;}
+.prods-grid{grid-template-columns:repeat(2,1fr);gap:9px;}
+.league-page{padding:20px 16px;}
+}
+@media(max-width:420px){
+.lp-teams-grid{grid-template-columns:repeat(2,1fr);}
+.prods-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+
+</head>
+<body>
+
+<div class="war-bar">⚠️ <span>עקב המלחמה ייתכנו עיכובים בזמני המשלוח — אנחנו עושים כמיטב יכולתנו 🙏</span></div>
+<div class="ann"><div class="ann-track">
+  <div class="ann-item">🚚 משלוח לכל הארץ <b>30 ₪</b></div><div class="ann-item">⭐ קופי 1:1 ברמה הכי גבוהה</div><div class="ann-item">🔄 ניתן להחלפות</div><div class="ann-item">🔒 רכישה מאובטחת</div><div class="ann-item">💬 שירות לקוחות בוואטסאפ</div><div class="ann-item">⚽ חולצות עונה 25/26 זמינות!</div>
+  <div class="ann-item">🚚 משלוח לכל הארץ <b>30 ₪</b></div><div class="ann-item">⭐ קופי 1:1 ברמה הכי גבוהה</div><div class="ann-item">🔄 ניתן להחלפות</div><div class="ann-item">🔒 רכישה מאובטחת</div><div class="ann-item">💬 שירות לקוחות בוואטסאפ</div><div class="ann-item">⚽ חולצות עונה 25/26 זמינות!</div>
+</div></div>
+
+<header>
+  <div class="hdr">
+    <div class="logo" onclick="goHome()">
+      <img class="logo-img" src="/mnt/user-data/uploads/IMG_7151.jpeg" alt="logo" onerror="this.style.display='none'">
+      <span class="logo-name">FC<em>JERSEYIL</em></span>
+    </div>
+    <nav class="main-nav">
+      <div class="ni"><button class="nb" onclick="showColl('all')">כל החולצות</button></div>
+      <div class="ni">
+        <button class="nb">נבחרות <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showColl('national')"><span class="ic">🌍</span>כל הנבחרות</div>
+          <div class="ddi" onclick="showNat('ארגנטינה')"><span class="ic">🇦🇷</span>ארגנטינה</div>
+          <div class="ddi" onclick="showNat('פורטוגל')"><span class="ic">🇵🇹</span>פורטוגל</div>
+          <div class="ddi" onclick="showNat('ברזיל')"><span class="ic">🇧🇷</span>ברזיל</div>
+          <div class="ddi" onclick="showNat('ישראל')"><span class="ic">🇮🇱</span>ישראל</div>
+          <div class="ddi" onclick="showNat('צרפת')"><span class="ic">🇫🇷</span>צרפת</div>
+          <div class="ddi" onclick="showNat('גרמניה')"><span class="ic">🇩🇪</span>גרמניה</div>
+          <div class="ddi" onclick="showNat('אנגליה')"><span class="ic">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>אנגליה</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">ספרדית 🇪🇸 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('spain')"><span class="ic">🇪🇸</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('real_madrid')"><span class="ic">⚪</span>ריאל מדריד</div>
+          <div class="ddi" onclick="showTeam('barcelona')"><span class="ic">🔵</span>ברצלונה</div>
+          <div class="ddi" onclick="showTeam('atletico')"><span class="ic">🔴</span>אטלטיקו מדריד</div>
+          <div class="ddi" onclick="showTeam('sevilla')"><span class="ic">⬜</span>סביליה</div>
+          <div class="ddi" onclick="showTeam('villarreal')"><span class="ic">💛</span>וייאריאל</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">אנגלית 🏴󠁧󠁢󠁥󠁮󠁧󠁿 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('england')"><span class="ic">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('man_city')"><span class="ic">🔵</span>מנצ'סטר סיטי</div>
+          <div class="ddi" onclick="showTeam('liverpool')"><span class="ic">🔴</span>ליברפול</div>
+          <div class="ddi" onclick="showTeam('arsenal')"><span class="ic">🔴</span>ארסנל</div>
+          <div class="ddi" onclick="showTeam('chelsea')"><span class="ic">💙</span>צ'לסי</div>
+          <div class="ddi" onclick="showTeam('man_utd')"><span class="ic">🔴</span>מנצ'סטר יונייטד</div>
+          <div class="ddi" onclick="showTeam('spurs')"><span class="ic">⬜</span>טוטנהאם</div>
+          <div class="ddi" onclick="showTeam('newcastle')"><span class="ic">⬛</span>ניוקאסל</div>
+          <div class="ddi" onclick="showTeam('aston_villa')"><span class="ic">🟣</span>אסטון וילה</div>
+          <div class="ddi" onclick="showTeam('west_ham')"><span class="ic">🔴</span>ווסט האם</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">איטלקית 🇮🇹 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('italy')"><span class="ic">🇮🇹</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('juventus')"><span class="ic">⬛</span>יובנטוס</div>
+          <div class="ddi" onclick="showTeam('milan')"><span class="ic">🔴</span>מילאן</div>
+          <div class="ddi" onclick="showTeam('inter')"><span class="ic">🔵</span>אינטר</div>
+          <div class="ddi" onclick="showTeam('napoli')"><span class="ic">🔵</span>נאפולי</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">גרמנית 🇩🇪 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('germany')"><span class="ic">🇩🇪</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('dortmund')"><span class="ic">💛</span>דורטמונד</div>
+          <div class="ddi" onclick="showTeam('bayern')"><span class="ic">🔴</span>בייר"ן</div>
+          <div class="ddi" onclick="showTeam('leverkusen')"><span class="ic">🔴</span>ליברקוזן</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">צרפתית 🇫🇷 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('france')"><span class="ic">🇫🇷</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('psg')"><span class="ic">🔵</span>PSG</div>
+          <div class="ddi" onclick="showTeam('marseille')"><span class="ic">💙</span>מרסיי</div>
+        </div>
+      </div>
+      <div class="ni">
+        <button class="nb">ליגת העל 🇮🇱 <span class="ch">▾</span></button>
+        <div class="nd">
+          <div class="ddi" onclick="showLeague('israel')"><span class="ic">🇮🇱</span>כל הליגה</div>
+          <div class="ddi" onclick="showTeam('beitar')"><span class="ic">💛</span>ביתר ירושלים</div>
+          <div class="ddi" onclick="showTeam('hapoel_ta')"><span class="ic">🔴</span>הפועל ת"א</div>
+          <div class="ddi" onclick="showTeam('maccabi_ta')"><span class="ic">💛</span>מכבי ת"א</div>
+          <div class="ddi" onclick="showTeam('hapoel_bs')"><span class="ic">🔵</span>הפועל ב"ש</div>
+          <div class="ddi" onclick="showTeam('maccabi_haifa')"><span class="ic">💚</span>מכבי חיפה</div>
+        </div>
+      </div>
+      <div class="ni"><button class="nb" onclick="showColl('retro')">רטרו ⏳</button></div>
+      <div class="ni"><button class="nb" onclick="showColl('nba')">NBA 🏀</button></div>
+      <div class="ni"><button class="nb" onclick="showColl('mystery')">מיסטרי 🎁</button></div>
+      <div class="ni"><button class="nb" onclick="showPage('contact')">צור קשר</button></div>
+    </nav>
+    <div class="hdr-r">
+      <button class="hb cart-hb" onclick="toggleCart()">🛒 <span id="clbl">עגלה</span><span class="cbadge" id="cbadge">0</span></button>
+      <button class="mob-btn" onclick="openMob()">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+
+<div class="mob-nav" id="mobNav" onclick="closeMobOut(event)">
+  <div class="mob-inner">
+    <div class="mob-top"><span class="logo-name" style="font-size:16px;">FCJERSEYIL</span><button class="mob-x" onclick="closeMob()">✕</button></div>
+    <div class="ms"><div class="mst">ראשי</div>
+      <div class="ml" onclick="showColl('all');closeMob()"><span class="mi">⚽</span>כל החולצות</div>
+      <div class="ml" onclick="showColl('national');closeMob()"><span class="mi">🌍</span>נבחרות</div>
+      <div class="ml" onclick="showColl('retro');closeMob()"><span class="mi">⏳</span>רטרו</div>
+      <div class="ml" onclick="showColl('mystery');closeMob()"><span class="mi">🎁</span>מיסטרי בוקס</div>
+      <div class="ml" onclick="showColl('nba');closeMob()"><span class="mi">🏀</span>NBA</div>
+    </div>
+    <div class="ms"><div class="mst">ליגות</div>
+      <div class="ml" onclick="showLeague('spain');closeMob()"><span class="mi">🇪🇸</span>ספרדית</div>
+      <div class="ml" onclick="showLeague('england');closeMob()"><span class="mi">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span>אנגלית</div>
+      <div class="ml" onclick="showLeague('italy');closeMob()"><span class="mi">🇮🇹</span>איטלקית</div>
+      <div class="ml" onclick="showLeague('germany');closeMob()"><span class="mi">🇩🇪</span>גרמנית</div>
+      <div class="ml" onclick="showLeague('france');closeMob()"><span class="mi">🇫🇷</span>צרפתית</div>
+      <div class="ml" onclick="showLeague('israel');closeMob()"><span class="mi">🇮🇱</span>ליגת העל</div>
+    </div>
+    <div class="ms"><div class="mst">כללי</div>
+      <div class="ml" onclick="showPage('contact');closeMob()"><span class="mi">💬</span>צור קשר</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HOME ═══ -->
+
+<div class="page on" id="page-home">
+  <section class="hero">
+    <div class="hgrid"></div>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hpill">⚡ קולקציה חדשה עונה 25/26</div>
+        <h1>חולצות כדורגל<br><em>ברמה אחרת</em></h1>
+        <p class="hero-sub">קופי 1:1 זהות למקוריות — כל הקבוצות, כל הליגות. מגיע אליך הביתה.</p>
+        <div class="hero-ctas">
+          <button class="btn btn-white" onclick="showColl('all')">🛍 לכל החולצות</button>
+          <button class="btn btn-ghost" onclick="showColl('mystery')">🎁 מיסטרי בוקס</button>
+        </div>
+        <div class="hstats">
+          <div class="hstat"><strong>500+</strong><span>חולצות</span></div>
+          <div class="hstat"><strong>30₪</strong><span>משלוח</span></div>
+          <div class="hstat"><strong>1:1</strong><span>קופי</span></div>
+          <div class="hstat"><strong>100%</strong><span>שביעות רצון</span></div>
+        </div>
+      </div>
+      <div class="hero-logo"><div class="hlc"><img src="/mnt/user-data/uploads/IMG_7151.jpeg" alt="FCJERSEYIL"></div></div>
+    </div>
+  </section>
+
+  <div class="trust"><div class="trust-inner">
+    <div class="ti">🚚 משלוח לכל הארץ</div>
+    <div class="ti">🔄 ניתן להחלפות</div>
+    <div class="ti">🔒 רכישה מאובטחת</div>
+    <div class="ti">⭐ קופי 1:1</div>
+    <div class="ti">💬 וואטסאפ</div>
+  </div></div>
+
+  <div class="sec">
+    <!-- Leagues Row -->
+    <div class="sec-row"><div><div class="sec-lbl">ליגות</div><h2 class="sec-title">ליגות כדורגל</h2></div></div>
+    <div class="cat-grid" style="margin-bottom:32px;">
+      <div class="cat-card" onclick="showLeague('spain')" style="background:linear-gradient(135deg,#78350f,#d97706);">
+        <div class="cc-bg">🇪🇸</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגה ספרדית</div><div class="cc-sub">ריאל, ברצלונה, אטלטיקו</div></div>
+      </div>
+      <div class="cat-card" onclick="showLeague('england')" style="background:linear-gradient(135deg,#1e3a5f,#1d4ed8);">
+        <div class="cc-bg">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגה אנגלית</div><div class="cc-sub">מנצ'סטר, ליברפול, ארסנל</div></div>
+      </div>
+      <div class="cat-card" onclick="showLeague('italy')" style="background:linear-gradient(135deg,#0f2027,#203a43);">
+        <div class="cc-bg">🇮🇹</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגה איטלקית</div><div class="cc-sub">מילאן, יובנטוס, אינטר</div></div>
+      </div>
+      <div class="cat-card" onclick="showLeague('germany')" style="background:linear-gradient(135deg,#111,#374151);">
+        <div class="cc-bg">🇩🇪</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגה גרמנית</div><div class="cc-sub">בורוסיה, בייר"ן</div></div>
+      </div>
+      <div class="cat-card" onclick="showLeague('france')" style="background:linear-gradient(135deg,#002395,#be123c);">
+        <div class="cc-bg">🇫🇷</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגה צרפתית</div><div class="cc-sub">PSG, מרסיי</div></div>
+      </div>
+      <div class="cat-card" onclick="showLeague('israel')" style="background:linear-gradient(135deg,#1e3a5f,#6d28d9);">
+        <div class="cc-bg">🇮🇱</div><div class="cc-grad"></div>
+        <div class="cc-info"><div class="cc-name">ליגת העל</div><div class="cc-sub">ביתר, הפועל, מכבי</div></div>
+      </div>
+    </div>
+
+```
+<!-- Nationals Row -->
+<div class="sec-row"><div><div class="sec-lbl">נבחרות</div><h2 class="sec-title">נבחרות לאומיות</h2></div><div class="va" onclick="showColl('national')">כל הנבחרות →</div></div>
+<div class="cat-grid" style="margin-bottom:32px;">
+  <div class="cat-card" onclick="showNat('ארגנטינה')" style="background:linear-gradient(135deg,#1e3a8a,#3b82f6);">
+    <div class="cc-bg">🇦🇷</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">ארגנטינה</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('ברזיל')" style="background:linear-gradient(135deg,#166534,#ca8a04);">
+    <div class="cc-bg">🇧🇷</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">ברזיל</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('פורטוגל')" style="background:linear-gradient(135deg,#166534,#b91c1c);">
+    <div class="cc-bg">🇵🇹</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">פורטוגל</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('ישראל')" style="background:linear-gradient(135deg,#1e3a8a,#e5e7eb);">
+    <div class="cc-bg">🇮🇱</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">ישראל</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('צרפת')" style="background:linear-gradient(135deg,#002395,#ed2939);">
+    <div class="cc-bg">🇫🇷</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">צרפת</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('גרמניה')" style="background:linear-gradient(135deg,#111,#d1d5db);">
+    <div class="cc-bg">🇩🇪</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">גרמניה</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('אנגליה')" style="background:linear-gradient(135deg,#b91c1c,#e5e7eb);">
+    <div class="cc-bg">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">אנגליה</div></div>
+  </div>
+  <div class="cat-card" onclick="showNat('ספרד')" style="background:linear-gradient(135deg,#b91c1c,#ca8a04);">
+    <div class="cc-bg">🇪🇸</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">ספרד</div></div>
+  </div>
+</div>
+
+<!-- Extra cats -->
+<div class="sec-row"><div><div class="sec-lbl">עוד קטגוריות</div><h2 class="sec-title">קטגוריות נוספות</h2></div></div>
+<div class="cat-grid">
+  <div class="cat-card" onclick="showColl('retro')" style="background:linear-gradient(135deg,#7c2d12,#c2410c);">
+    <div class="cc-bg">⏳</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">חולצות רטרו</div><div class="cc-sub">120 ₪</div></div>
+  </div>
+  <div class="cat-card" onclick="showColl('nba')" style="background:linear-gradient(135deg,#1d428a,#552583);">
+    <div class="cc-bg">🏀</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">NBA</div><div class="cc-sub">לייקרס, ווריורס</div></div>
+  </div>
+  <div class="cat-card" onclick="showColl('kids')" style="background:linear-gradient(135deg,#0e7490,#0284c7);">
+    <div class="cc-bg">🧒</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">ילדים</div></div>
+  </div>
+  <div class="cat-card" onclick="showColl('mystery')" style="background:linear-gradient(135deg,#1e003e,#3b0764,#1643c4);">
+    <div class="cc-bg">🎁</div><div class="cc-grad"></div><div class="cc-info"><div class="cc-name">מיסטרי בוקס</div><div class="cc-sub">100₪ / 110₪</div></div>
+  </div>
+</div>
+```
+
+  </div>
+
+  <!-- Bestsellers -->
+
+  <div style="background:var(--off);padding:48px 0;">
+    <div class="sec" style="padding-top:0;padding-bottom:0;">
+      <div class="sec-row">
+        <div><div class="sec-lbl">הנמכרים ביותר</div><h2 class="sec-title">⭐ הבחירות המובילות</h2></div>
+        <div class="va" onclick="showColl('all')">לכל החולצות →</div>
+      </div>
+      <div class="prods-grid" id="bs-grid"></div>
+    </div>
+  </div>
+
+  <div class="faq-wrap">
+    <div style="text-align:center;margin-bottom:22px;"><div class="sec-lbl" style="text-align:center;">שאלות ותשובות</div><h2 class="sec-title">שאלות נפוצות</h2></div>
+    <div class="faq-item"><button class="faq-q" onclick="tfaq(this)">זמני משלוח<span class="fc">▼</span></button><div class="faq-a">6-17 ימי עסקים. <strong>⚠️ עקב המלחמה ייתכנו עיכובים</strong>. משלוח <strong>30 ₪</strong> לכל הארץ.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="tfaq(this)">מה המחירים?<span class="fc">▼</span></button><div class="faq-a">חולצה רגילה <strong>100₪</strong> · רטרו <strong>120₪</strong> · מיסטרי רגיל <strong>100₪</strong> · מיסטרי רטרו <strong>110₪</strong> · משלוח <strong>30₪</strong></div></div>
+    <div class="faq-item"><button class="faq-q" onclick="tfaq(this)">אמצעי תשלום?<span class="fc">▼</span></button><div class="faq-a">כל סוגי האשראי, ביט, פייבוקס, העברה בנקאית דרך וואטסאפ.</div></div>
+    <div class="faq-item"><button class="faq-q" onclick="tfaq(this)">החולצות מקוריות?<span class="fc">▼</span></button><div class="faq-a">לא — אך קופי 1:1 זהות למקוריות ברמה הכי גבוהה שתמצאו.</div></div>
+  </div>
+</div>
+
+<!-- ═══ LEAGUE PAGE (with team buttons) ═══ -->
+
+<div class="page" id="page-league">
+  <div class="coll-hero">
+    <div class="coll-inner">
+      <div class="breadcrumb" onclick="goHome()">← דף הבית / <span id="lp-bc">ליגה</span></div>
+      <div class="coll-title-txt" id="lp-title">ליגה</div>
+      <div class="coll-desc-txt" id="lp-desc"></div>
+    </div>
+  </div>
+  <div class="league-page">
+    <div class="lp-teams">
+      <div style="font-size:15px;font-weight:900;margin-bottom:14px;color:var(--text);">בחר קבוצה:</div>
+      <div class="lp-teams-grid" id="lp-teams-grid"></div>
+    </div>
+    <div class="lp-prods">
+      <div class="lp-prods-title" id="lp-prods-title">כל חולצות הליגה</div>
+      <div class="prods-grid" id="lp-prods-grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ COLLECTION PAGE ═══ -->
+
+<div class="page" id="page-coll">
+  <div class="coll-hero">
+    <div class="coll-inner">
+      <div class="breadcrumb" onclick="goHome()">← דף הבית / <span id="coll-bc">קטגוריה</span></div>
+      <div class="coll-title-txt" id="coll-title">חולצות</div>
+      <div class="coll-desc-txt" id="coll-desc"></div>
+      <div class="coll-cnt" id="coll-count"></div>
+    </div>
+  </div>
+  <div class="coll-body"><div class="prods-grid" id="grid-coll"></div></div>
+</div>
+
+<!-- ═══ PRODUCT PAGE ═══ -->
+
+<div class="page" id="page-prod">
+  <div class="prod-page" id="prod-content"></div>
+</div>
+
+<!-- ═══ CONTACT PAGE ═══ -->
+
+<div class="page" id="page-contact">
+  <div class="contact-hero">
+    <div style="font-size:10px;font-weight:900;letter-spacing:3px;opacity:.5;margin-bottom:8px;">צרו קשר</div>
+    <h1 style="font-size:clamp(26px,5vw,50px);font-weight:900;letter-spacing:-2px;">יש שאלה? 💬</h1>
+    <p style="margin-top:9px;opacity:.65;font-size:14px;max-width:340px;margin:9px auto 0;">שלח הודעה ונחזור אליך מהר</p>
+  </div>
+  <div class="contact-body">
+    <div style="background:#fef2f2;border:1.5px solid #fecaca;border-radius:12px;padding:14px 16px;margin-bottom:18px;display:flex;gap:10px;align-items:flex-start;">
+      <span style="font-size:17px;">⚠️</span>
+      <div style="font-size:13px;color:#991b1b;line-height:1.6;font-weight:600;">עקב המלחמה ייתכנו עיכובים. אנחנו עושים כמיטב יכולתנו.</div>
+    </div>
+    <a href="https://api.whatsapp.com/send/?phone=972534658272" target="_blank" class="ccard">
+      <div class="ccard-ic" style="background:#dcfce7;color:#15803d;">💬</div>
+      <div class="ccard-t"><h4>שירות לקוחות — וואטסאפ</h4><p>הדרך הכי מהירה</p></div>
+      <span class="ccard-arr">←</span>
+    </a>
+    <a href="https://www.instagram.com/fcjerseyil?igsh=YXN5NGFsN2o0dTht" target="_blank" class="ccard">
+      <div class="ccard-ic" style="background:#fce7f3;color:#9d174d;">📸</div>
+      <div class="ccard-t"><h4>אינסטגרם</h4><p>@fcjerseyil</p></div>
+      <span class="ccard-arr">←</span>
+    </a>
+    <a href="https://www.tiktok.com/@fcjerseyil" target="_blank" class="ccard">
+      <div class="ccard-ic" style="background:#f0fdf4;color:#166534;font-size:18px;">♪</div>
+      <div class="ccard-t"><h4>טיקטוק</h4><p>@fcjerseyil</p></div>
+      <span class="ccard-arr">←</span>
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="fg">
+      <div>
+        <div class="flogo">FCJERSEYIL</div>
+        <p class="fdesc">חולצות כדורגל ברמה הכי גבוהה. קופי 1:1 זהות למקוריות.</p>
+        <div class="fsoc">
+          <a class="fsb" href="https://www.instagram.com/fcjerseyil?igsh=YXN5NGFsN2o0dTht" target="_blank">IG</a>
+          <a class="fsb" href="https://www.tiktok.com/@fcjerseyil" target="_blank">TT</a>
+          <a class="fsb" href="https://api.whatsapp.com/send/?phone=972534658272" target="_blank">WA</a>
+        </div>
+      </div>
+      <div class="fc4"><h4>קטגוריות</h4><ul class="flinks">
+        <li><a onclick="showColl('national')">נבחרות</a></li>
+        <li><a onclick="showColl('retro')">רטרו</a></li>
+        <li><a onclick="showColl('mystery')">מיסטרי בוקס</a></li>
+        <li><a onclick="showColl('nba')">NBA</a></li>
+        <li><a onclick="showColl('kids')">ילדים</a></li>
+      </ul></div>
+      <div class="fc4"><h4>ליגות</h4><ul class="flinks">
+        <li><a onclick="showLeague('spain')">ספרדית 🇪🇸</a></li>
+        <li><a onclick="showLeague('england')">אנגלית 🏴󠁧󠁢󠁥󠁮󠁧󠁿</a></li>
+        <li><a onclick="showLeague('italy')">איטלקית 🇮🇹</a></li>
+        <li><a onclick="showLeague('germany')">גרמנית 🇩🇪</a></li>
+        <li><a onclick="showLeague('france')">צרפתית 🇫🇷</a></li>
+        <li><a onclick="showLeague('israel')">ליגת העל 🇮🇱</a></li>
+      </ul></div>
+      <div class="fc4"><h4>תמיכה</h4><ul class="flinks">
+        <li><a href="https://api.whatsapp.com/send/?phone=972534658272" target="_blank">וואטסאפ</a></li>
+        <li><a onclick="showPage('contact')">צור קשר</a></li>
+        <li><a>מדיניות החזרות</a></li>
+        <li><a>תקנון שימוש</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <div class="fcopy">© 2026 FCJERSEYIL. כל הזכויות שמורות.</div>
+      <div class="fpay"><div class="fpb">VISA</div><div class="fpb">MASTERCARD</div><div class="fpb">BIT</div><div class="fpb">PAYBOX</div></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://api.whatsapp.com/send/?phone=972534658272" target="_blank">💬</a>
+
+<div class="cart-bg" id="cartBg" onclick="toggleCart()"></div>
+<div class="cart-dr" id="cartDr">
+  <div class="cart-hdr">
+    <div class="cart-hdr-l"><div class="cart-ico">🛒</div><div class="cart-hdr-t"><h3>העגלה שלי</h3><span id="chsub">ריקה</span></div></div>
+    <button class="cart-xbtn" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-list" id="cartList"></div>
+  <div class="cart-ftr">
+    <div class="cfrows">
+      <div class="cfrow"><span>מוצרים</span><span id="cfsub">0 ₪</span></div>
+      <div class="cfrow"><span>משלוח</span><span id="cfship">—</span></div>
+      <div class="cfrow total"><span>סה"כ</span><span id="cftotal">0 ₪</span></div>
+    </div>
+    <button class="btn btn-blue" style="width:100%;justify-content:center;padding:13px;font-size:14.5px;border-radius:9px;" onclick="checkout()">לתשלום בוואטסאפ ←</button>
+    <div class="cfnote">🔒 רכישה מאובטחת</div>
+  </div>
+</div>
+
+<div class="sz-bg" id="szModal" onclick="closeSzOut(event)">
+  <div class="sz-modal">
+    <div class="sm-top"><h3>בחר מידה</h3><button class="sm-x" onclick="closeSz()">✕</button></div>
+    <div class="sm-sub" id="szSub"></div>
+    <div class="sm-szs" id="szSzs"></div>
+    <button class="btn btn-blue" style="width:100%;justify-content:center;padding:13px;font-size:14.5px;border-radius:9px;" onclick="confirmAdd()">הוסף לעגלה 🛒</button>
+  </div>
+</div>
+<div class="toast" id="toast"><span id="toastTxt"></span></div>
+
+<script>
+const PRC={R:100,RETRO:120,M:100,MR:110,SHIP:30};
+
+// ── TEAMS definition ──
+const TEAMS = {
+  // Spain
+  real_madrid:{name:'ריאל מדריד',league:'spain',img:'https://images.footballfanatics.com/real-madrid/mens-adidas-white-real-madrid-2024/25-home-authentic-jersey_pi5671000_altimages_ff_5671163-f36bb4fb67d0e70e74d6_full.jpg',emoji:'⚪',bg:'linear-gradient(135deg,#f5f5f5,#ddd)'},
+  barcelona:{name:'ברצלונה',league:'spain',img:'https://images.footballfanatics.com/fc-barcelona/mens-nike-blue-fc-barcelona-2025/26-home-match-authentic-jersey_pi5906000_altimages_ff_5906001-b3a59e5ed3e63b13d5b9_full.jpg',emoji:'🔵🔴',bg:'linear-gradient(135deg,#004d98,#a50044)'},
+  atletico:{name:'אטלטיקו מדריד',league:'spain',img:'https://www.footballkitarchive.com/media/202310/atletico-madrid-home-shirt-2024-25.jpg',emoji:'🔴⬜',bg:'linear-gradient(135deg,#ce0025,#fff)'},
+  sevilla:{name:'סביליה',league:'spain',img:'https://www.footballkitarchive.com/media/202406/sevilla-home-shirt-2024-25.jpg',emoji:'⬜🔴',bg:'linear-gradient(135deg,#fff,#b91c1c)'},
+  villarreal:{name:'וייאריאל',league:'spain',img:'https://www.footballkitarchive.com/media/202406/villarreal-home-shirt-2024-25.jpg',emoji:'💛',bg:'linear-gradient(135deg,#fde001,#ca8a04)'},
+  // England
+  man_city:{name:'מנצ\'סטר סיטי',league:'england',img:'https://images.footballfanatics.com/manchester-city/mens-puma-sky-blue-manchester-city-2024/25-home-authentic-jersey_pi5537000_altimages_ff_5537012-7f47e40e03aa2b1daf73_full.jpg',emoji:'🔵',bg:'linear-gradient(135deg,#6cabdd,#1c62b7)'},
+  liverpool:{name:'ליברפול',league:'england',img:'https://www.footballkitarchive.com/media/202406/liverpool-home-shirt-2024-25.jpg',emoji:'🔴',bg:'linear-gradient(135deg,#c8102e,#8c0023)'},
+  arsenal:{name:'ארסנל',league:'england',img:'https://www.footballkitarchive.com/media/202406/arsenal-home-shirt-2024-25.jpg',emoji:'🔴⬜',bg:'linear-gradient(135deg,#ef0107,#fff)'},
+  chelsea:{name:'צ\'לסי',league:'england',img:'https://www.footballkitarchive.com/media/202406/chelsea-home-shirt-2024-25.jpg',emoji:'💙',bg:'linear-gradient(135deg,#034694,#001f5b)'},
+  man_utd:{name:'מנצ\'סטר יונייטד',league:'england',img:'https://www.footballkitarchive.com/media/202406/manchester-united-home-shirt-2024-25.jpg',emoji:'🔴⚫',bg:'linear-gradient(135deg,#da291c,#1a1a1a)'},
+  spurs:{name:'טוטנהאם',league:'england',img:'https://www.footballkitarchive.com/media/202406/tottenham-hotspur-home-shirt-2024-25.jpg',emoji:'⬜',bg:'linear-gradient(135deg,#fff,#e5e7eb)'},
+  newcastle:{name:'ניוקאסל יונייטד',league:'england',img:'https://www.footballkitarchive.com/media/202406/newcastle-united-home-shirt-2024-25.jpg',emoji:'⬛⬜',bg:'linear-gradient(135deg,#1a1a1a,#e5e7eb)'},
+  aston_villa:{name:'אסטון וילה',league:'england',img:'https://www.footballkitarchive.com/media/202406/aston-villa-home-shirt-2024-25.jpg',emoji:'🟣',bg:'linear-gradient(135deg,#670e36,#95bfe5)'},
+  west_ham:{name:'ווסט האם',league:'england',img:'https://www.footballkitarchive.com/media/202406/west-ham-united-home-shirt-2024-25.jpg',emoji:'🔴💙',bg:'linear-gradient(135deg,#7a263a,#1bb1e7)'},
+  // Italy
+  juventus:{name:'יובנטוס',league:'italy',img:'https://www.footballkitarchive.com/media/202406/juventus-home-shirt-2024-25.jpg',emoji:'⬛⬜',bg:'linear-gradient(135deg,#1a1a1a,#e5e7eb)'},
+  milan:{name:'מילאן',league:'italy',img:'https://www.footballkitarchive.com/media/202406/ac-milan-home-shirt-2024-25.jpg',emoji:'🔴⚫',bg:'linear-gradient(135deg,#c62828,#1a1a1a)'},
+  inter:{name:'אינטר מילאן',league:'italy',img:'https://www.footballkitarchive.com/media/202406/inter-milan-home-shirt-2024-25.jpg',emoji:'🔵⚫',bg:'linear-gradient(135deg,#003399,#1a1a1a)'},
+  napoli:{name:'נאפולי',league:'italy',img:'https://www.footballkitarchive.com/media/202406/napoli-home-shirt-2024-25.jpg',emoji:'🔵',bg:'linear-gradient(135deg,#009fda,#0077b3)'},
+  // Germany
+  dortmund:{name:'בורוסיה דורטמונד',league:'germany',img:'https://images.footballfanatics.com/borussia-dortmund/mens-puma-yellow-borussia-dortmund-2024/25-home-authentic-jersey_pi5538000_altimages_ff_5538001-c5f4de44e9e28c5cf99e_full.jpg',emoji:'💛⚫',bg:'linear-gradient(135deg,#fde001,#1a1a1a)'},
+  bayern:{name:'בייר"ן מינכן',league:'germany',img:'https://www.footballkitarchive.com/media/202406/bayern-munich-home-shirt-2024-25.jpg',emoji:'🔴⬜',bg:'linear-gradient(135deg,#dc052d,#fff)'},
+  leverkusen:{name:'באייר ליברקוזן',league:'germany',img:'https://www.footballkitarchive.com/media/202406/bayer-leverkusen-home-shirt-2024-25.jpg',emoji:'🔴⚫',bg:'linear-gradient(135deg,#e00000,#111)'},
+  // France
+  psg:{name:'PSG',league:'france',img:'https://www.footballkitarchive.com/media/202406/paris-saint-germain-home-shirt-2024-25.jpg',emoji:'🔵🔴',bg:'linear-gradient(135deg,#004170,#da291c)'},
+  marseille:{name:'מרסיי',league:'france',img:'https://www.footballkitarchive.com/media/202406/olympique-marseille-home-shirt-2024-25.jpg',emoji:'💙⬜',bg:'linear-gradient(135deg,#009fc4,#fff)'},
+  // Israel
+  beitar:{name:'ביתר ירושלים',league:'israel',img:'https://www.footballkitarchive.com/media/202406/beitar-jerusalem-home-shirt-2024-25.jpg',emoji:'💛🖤',bg:'linear-gradient(135deg,#ffd700,#1a1a1a)'},
+  hapoel_ta:{name:'הפועל תל אביב',league:'israel',img:'https://www.footballkitarchive.com/media/202406/hapoel-tel-aviv-home-shirt-2024-25.jpg',emoji:'❤️⬜',bg:'linear-gradient(135deg,#d62020,#fff)'},
+  maccabi_ta:{name:'מכבי תל אביב',league:'israel',img:'https://www.footballkitarchive.com/media/202406/maccabi-tel-aviv-home-shirt-2024-25.jpg',emoji:'💛🔵',bg:'linear-gradient(135deg,#fff200,#007dc3)'},
+  hapoel_bs:{name:'הפועל ב"ש',league:'israel',img:'https://www.footballkitarchive.com/media/202406/hapoel-beer-sheva-home-shirt-2024-25.jpg',emoji:'🔵⬜',bg:'linear-gradient(135deg,#003580,#fff)'},
+  maccabi_haifa:{name:'מכבי חיפה',league:'israel',img:'https://www.footballkitarchive.com/media/202406/maccabi-haifa-home-shirt-2024-25.jpg',emoji:'💚⬜',bg:'linear-gradient(135deg,#006600,#fff)'},
+};
+
+const LEAGUES = {
+  spain:{name:'ליגה ספרדית 🇪🇸',desc:'La Liga — ריאל מדריד, ברצלונה ועוד',teams:['real_madrid','barcelona','atletico','sevilla','villarreal']},
+  england:{name:'ליגה אנגלית 🏴󠁧󠁢󠁥󠁮󠁧󠁿',desc:'Premier League — כל 9 הקבוצות המובילות',teams:['man_city','liverpool','arsenal','chelsea','man_utd','spurs','newcastle','aston_villa','west_ham']},
+  italy:{name:'ליגה איטלקית 🇮🇹',desc:'Serie A — מילאן, יובנטוס, אינטר ועוד',teams:['juventus','milan','inter','napoli']},
+  germany:{name:'ליגה גרמנית 🇩🇪',desc:'Bundesliga — דורטמונד, בייר"ן ועוד',teams:['dortmund','bayern','leverkusen']},
+  france:{name:'ליגה צרפתית 🇫🇷',desc:'Ligue 1 — PSG, מרסיי',teams:['psg','marseille']},
+  israel:{name:'ליגת העל 🇮🇱',desc:'ליגת העל הישראלית',teams:['beitar','hapoel_ta','maccabi_ta','hapoel_bs','maccabi_haifa']},
+};
+
+// Each team gets products auto-generated
+function mkTeamProducts(teamKey) {
+  const t = TEAMS[teamKey];
+  if (!t) return [];
+  return [
+    {id:`${teamKey}_home`,name:`חולצה ${t.name} בית 25/26`,price:PRC.R,cat:t.league,teamKey,image:t.img,badge:'new',useEmoji:t.emoji,emojiColor:t.bg},
+    {id:`${teamKey}_away`,name:`חולצה ${t.name} חוץ 25/26`,price:PRC.R,cat:t.league,teamKey,badge:'new',useEmoji:t.emoji,emojiColor:t.bg},
+  ];
+}
+
+// Generate all team products
+const teamProducts = Object.keys(TEAMS).flatMap(k => mkTeamProducts(k));
+
+// Manual extra products (national, retro, nba, kids, mystery)
+const extraProducts = [
+  // National
+  {id:'nat_arg',name:'חולצה נבחרת ארגנטינה 25/26',price:PRC.R,cat:'national',natName:'ארגנטינה',image:'https://m.media-amazon.com/images/I/61qW+TwDVLL._AC_SX679_.jpg',badge:'new',useEmoji:'🇦🇷',emojiColor:'linear-gradient(135deg,#74b9ff,#0984e3)'},
+  {id:'nat_bra',name:'חולצה נבחרת ברזיל 25/26',price:PRC.R,cat:'national',natName:'ברזיל',badge:'new',useEmoji:'🇧🇷',emojiColor:'linear-gradient(135deg,#009c3b,#ffdf00)'},
+  {id:'nat_por',name:'חולצה נבחרת פורטוגל 25/26',price:PRC.R,cat:'national',natName:'פורטוגל',badge:'new',useEmoji:'🇵🇹',emojiColor:'linear-gradient(135deg,#006600,#cc0000)'},
+  {id:'nat_isr',name:'חולצה נבחרת ישראל ספיישל',price:PRC.R,cat:'national',natName:'ישראל',badge:'special',useEmoji:'🇮🇱⭐',emojiColor:'linear-gradient(135deg,#dce6ff,#fff)'},
+  {id:'nat_fra',name:'חולצה נבחרת צרפת 25/26',price:PRC.R,cat:'national',natName:'צרפת',badge:'new',useEmoji:'🇫🇷',emojiColor:'linear-gradient(135deg,#002395,#ed2939)'},
+  {id:'nat_ger',name:'חולצה נבחרת גרמניה 25/26',price:PRC.R,cat:'national',natName:'גרמניה',badge:'new',useEmoji:'🇩🇪',emojiColor:'linear-gradient(135deg,#1a1a1a,#ddd)'},
+  {id:'nat_eng',name:'חולצה נבחרת אנגליה 25/26',price:PRC.R,cat:'national',natName:'אנגליה',badge:'new',useEmoji:'🏴󠁧󠁢󠁥󠁮󠁧󠁿',emojiColor:'linear-gradient(135deg,#c8102e,#fff)'},
+  {id:'nat_esp',name:'חולצה נבחרת ספרד 25/26',price:PRC.R,cat:'national',natName:'ספרד',badge:'new',useEmoji:'🇪🇸',emojiColor:'linear-gradient(135deg,#c60b1e,#f1bf00)'},
+  {id:'nat_bel',name:'חולצה נבחרת בלגיה 25/26',price:PRC.R,cat:'national',natName:'בלגיה',badge:'new',useEmoji:'🇧🇪',emojiColor:'linear-gradient(135deg,#000,#f00)'},
+  {id:'nat_ned',name:'חולצה נבחרת הולנד 25/26',price:PRC.R,cat:'national',natName:'הולנד',badge:'new',useEmoji:'🇳🇱',emojiColor:'linear-gradient(135deg,#ff7300,#1e3a5f)'},
+  // Retro
+  {id:'ret_barca',name:'חולצה ברצלונה רטרו 14/15',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'🔵🔴',emojiColor:'linear-gradient(135deg,#004d98,#a50044)'},
+  {id:'ret_manu',name:'חולצה מנצ\'סטר יונייטד רטרו 07/08',price:PRC.RETRO,cat:'retro',image:'https://www.manchesterunitedfootballkits.com/wp-content/uploads/2023/06/Manchester-United-2007-08-Home-Retro-Jersey.jpg',badge:'retro',useEmoji:'🔴⚫',emojiColor:'linear-gradient(135deg,#c62828,#1a1a1a)'},
+  {id:'ret_milan',name:'חולצה מילאן רטרו 06/07',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'🔴⚫',emojiColor:'linear-gradient(135deg,#d63031,#2d3436)'},
+  {id:'ret_bra98',name:'חולצה ברזיל רטרו 98/99',price:PRC.RETRO,cat:'retro',image:'https://www.ogasports.com/wp-content/uploads/2023/05/Brazil-1998-Home-Retro-Jersey.jpg',badge:'retro',useEmoji:'🇧🇷',emojiColor:'linear-gradient(135deg,#009c3b,#ffdf00)'},
+  {id:'ret_real01',name:'חולצה ריאל מדריד רטרו 01/02',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'👑⚪',emojiColor:'linear-gradient(135deg,#fff5d6,#fffbe0)'},
+  {id:'ret_inter',name:'חולצה אינטר רטרו 09/10',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'🔵⚫',emojiColor:'linear-gradient(135deg,#003399,#1a1a1a)'},
+  {id:'ret_ars',name:'חולצה ארסנל רטרו 03/04',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'🔴⬜',emojiColor:'linear-gradient(135deg,#db0007,#fff)'},
+  {id:'ret_liv',name:'חולצה ליברפול רטרו 04/05',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'🔴',emojiColor:'linear-gradient(135deg,#c8102e,#8c0023)'},
+  {id:'ret_juv',name:'חולצה יובנטוס רטרו 96/97',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'⬛⬜',emojiColor:'linear-gradient(135deg,#1a1a1a,#e5e7eb)'},
+  {id:'ret_chelsea',name:'חולצה צ\'לסי רטרו 04/05',price:PRC.RETRO,cat:'retro',badge:'retro',useEmoji:'💙',emojiColor:'linear-gradient(135deg,#034694,#001f5b)'},
+  // NBA
+  {id:'nba_lakers_lbj',name:'גופיית לייקרס – לברון ג\'יימס',price:PRC.R,cat:'nba',badge:'sale',useEmoji:'💛💜',emojiColor:'linear-gradient(135deg,#fdb927,#552583)'},
+  {id:'nba_lakers_luka',name:'גופיית לייקרס – לוקה דונציץ\'',price:PRC.R,cat:'nba',badge:'new',useEmoji:'💛💜',emojiColor:'linear-gradient(135deg,#fdb927,#552583)'},
+  {id:'nba_gsw',name:'גופיית גולדן סטייט – קרי',price:PRC.R,cat:'nba',badge:'new',useEmoji:'💙💛',emojiColor:'linear-gradient(135deg,#1d428a,#ffc72c)'},
+  {id:'nba_dani',name:'גופיית דני אבדיה אולסטאר',price:PRC.R,cat:'nba',badge:'special',useEmoji:'🇮🇱🏀',emojiColor:'linear-gradient(135deg,#1a4fd6,#fff)'},
+  {id:'nba_celtics',name:'גופיית בוסטון סלטיקס',price:PRC.R,cat:'nba',badge:'new',useEmoji:'💚',emojiColor:'linear-gradient(135deg,#007a33,#fff)'},
+  // Kids
+  {id:'kids_real',name:'חולצה ילדים ריאל מדריד',price:PRC.R,cat:'kids',badge:'new',useEmoji:'⚽🧒',emojiColor:'linear-gradient(135deg,#f5f5f5,#e0e0e0)'},
+  {id:'kids_barca',name:'חולצה ילדים ברצלונה',price:PRC.R,cat:'kids',badge:'new',useEmoji:'🔵🔴',emojiColor:'linear-gradient(135deg,#004d98,#a50044)'},
+  {id:'kids_arg',name:'חולצה ילדים ארגנטינה',price:PRC.R,cat:'kids',badge:'new',useEmoji:'🇦🇷🧒',emojiColor:'linear-gradient(135deg,#74b9ff,#0984e3)'},
+  {id:'kids_bra',name:'חולצה ילדים רטרו ברזיל',price:PRC.RETRO,cat:'kids',badge:'retro',useEmoji:'🇧🇷⭐',emojiColor:'linear-gradient(135deg,#009c3b,#ffdf00)'},
+  // Mystery
+  {id:'myst_r',name:'מיסטרי בוקס רגיל',price:PRC.M,cat:'mystery',badge:'special',useEmoji:'🎁',emojiColor:'linear-gradient(135deg,#1e003e,#1643c4)',isMystery:true},
+  {id:'myst_ret',name:'מיסטרי בוקס רטרו',price:PRC.MR,cat:'mystery',badge:'retro',useEmoji:'🎁⏳',emojiColor:'linear-gradient(135deg,#7c3aed,#2d1b69)',isMystery:true},
+];
+
+const allProducts = [...teamProducts, ...extraProducts];
+
+const bsIds=['real_madrid_home','nat_arg','man_city_home','ret_manu','nat_bra','ret_bra98','nba_lakers_lbj','ret_milan'];
+
+let cart=[],cartOpen=false,pendProd=null,selSz=null,curProd=null;
+let currentLeagueKey=null;
+
+// ── RENDER PRODUCT CARD ──
+function mkCard(p,oc){
+  const bl={new:'pb-new',retro:'pb-retro',sale:'pb-sale',special:'pb-special'};
+  const bt={new:'חדש',retro:'רטרו',sale:'מבצע',special:'מיוחד'};
+  const pjson=JSON.stringify(p).replace(/"/g,'&quot;');
+  const img=p.image?`<img class="pimg" src="${p.image}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.nextSibling.style.display='flex'">`:''
+  const em=`<div class="pemoji" style="background:${p.emojiColor||'#e8ecf5'};display:${p.image?'none':'flex'}">${p.useEmoji||'⚽'}</div>`;
+  return `<div class="pcard" onclick="${oc}">
+    <div class="pcard-img">${img}${em}
+      <div class="pov"><button class="qadd" onclick="event.stopPropagation();openSzModal(${pjson})">+ הוסף לעגלה</button></div>
+    </div>
+    ${p.badge?`<div class="pbadge ${bl[p.badge]||'pb-new'}">${bt[p.badge]||'חדש'}</div>`:''}
+    <div class="pinfo"><div class="pname">${p.name}</div><div class="pprice">${p.price} ₪</div></div>
+  </div>`;
+}
+
+// ── RENDER TEAM BUTTON ──
+function mkTeamBtn(teamKey, activeKey) {
+  const t = TEAMS[teamKey];
+  if (!t) return '';
+  const isActive = teamKey === activeKey;
+  const imgEl = `<img src="${t.img}" alt="${t.name}" onerror="this.style.display='none';this.nextSibling.style.display='flex'"><div class="tbemoji" style="display:none;background:${t.bg}">${t.emoji}</div>`;
+  return `<div class="lp-team-btn${isActive?' active':''}" onclick="filterTeam('${teamKey}')">
+    <div class="lp-tb-img">${imgEl}</div>
+    <div class="lp-tb-name">${t.name}</div>
+  </div>`;
+}
+
+// ── PAGE ROUTING ──
+function showPage(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('on'));document.getElementById('page-'+n).classList.add('on');window.scrollTo({top:0,behavior:'smooth'});}
+function goHome(){showPage('home');}
+
+function showColl(cat){
+  const meta={
+    all:{title:'כל החולצות',desc:'כל הקולקציות שלנו'},
+    national:{title:'נבחרות 🌍',desc:'כל נבחרות העולם — 100 ₪'},
+    retro:{title:'חולצות רטרו ⏳',desc:'קלאסיקות שלא נשכחות — 120 ₪'},
+    nba:{title:'NBA 🏀',desc:'גופיות ה-NBA'},
+    kids:{title:'ילדים 🧒',desc:'חולצות לכל הגילאים'},
+    mystery:{title:'מיסטרי בוקס 🎁',desc:'רגיל 100₪ / רטרו 110₪ — הפתעה!'},
+  };
+  const m=meta[cat]||meta.all;
+  document.getElementById('coll-bc').textContent=m.title;
+  document.getElementById('coll-title').textContent=m.title;
+  document.getElementById('coll-desc').textContent=m.desc;
+  const list=cat==='all'?allProducts:allProducts.filter(p=>p.cat===cat);
+  document.getElementById('coll-count').textContent=list.length+' פריטים';
+  document.getElementById('grid-coll').innerHTML=list.map(p=>mkCard(p,`openProd('${p.id}')`)).join('');
+  showPage('coll');
+}
+
+function showNat(name){
+  const list=allProducts.filter(p=>p.cat==='national'&&(p.natName===name||p.name.includes(name)));
+  document.getElementById('coll-bc').textContent='נבחרת '+name;
+  document.getElementById('coll-title').textContent='נבחרת '+name;
+  document.getElementById('coll-desc').textContent='';
+  document.getElementById('coll-count').textContent=list.length+' פריטים';
+  document.getElementById('grid-coll').innerHTML=list.map(p=>mkCard(p,`openProd('${p.id}')`)).join('');
+  showPage('coll');
+}
+
+function showLeague(key) {
+  const lg = LEAGUES[key];
+  if (!lg) return;
+  currentLeagueKey = key;
+  document.getElementById('lp-bc').textContent=lg.name;
+  document.getElementById('lp-title').textContent=lg.name;
+  document.getElementById('lp-desc').textContent=lg.desc;
+  // Render team buttons (none selected)
+  document.getElementById('lp-teams-grid').innerHTML=lg.teams.map(t=>mkTeamBtn(t,null)).join('');
+  // Show all league products
+  const list=allProducts.filter(p=>p.cat===key);
+  document.getElementById('lp-prods-title').textContent='כל חולצות הליגה ('+list.length+')';
+  document.getElementById('lp-prods-grid').innerHTML=list.map(p=>mkCard(p,`openProd('${p.id}')`)).join('');
+  showPage('league');
+}
+
+function showTeam(teamKey) {
+  const t=TEAMS[teamKey];
+  if(!t) return;
+  currentLeagueKey=t.league;
+  const lg=LEAGUES[t.league];
+  document.getElementById('lp-bc').textContent=lg?lg.name:t.league;
+  document.getElementById('lp-title').textContent=lg?lg.name:t.league;
+  document.getElementById('lp-desc').textContent='';
+  // Render team buttons with this one active
+  document.getElementById('lp-teams-grid').innerHTML=(lg?lg.teams:[teamKey]).map(tk=>mkTeamBtn(tk,teamKey)).join('');
+  filterTeamProducts(teamKey);
+  showPage('league');
+}
+
+function filterTeam(teamKey) {
+  // Toggle: if already active, show all
+  const allBtns=document.querySelectorAll('.lp-team-btn');
+  const wasActive=document.querySelector('.lp-team-btn.active');
+  const clickedBtn=[...allBtns].find(b=>b.getAttribute('onclick')===`filterTeam('${teamKey}')`);
+  const isCurrentlyActive=clickedBtn&&clickedBtn.classList.contains('active');
+  allBtns.forEach(b=>b.classList.remove('active'));
+  if(isCurrentlyActive){
+    // deselect — show all league
+    const list=allProducts.filter(p=>p.cat===currentLeagueKey);
+    document.getElementById('lp-prods-title').textContent='כל חולצות הליגה ('+list.length+')';
+    document.getElementById('lp-prods-grid').innerHTML=list.map(p=>mkCard(p,`openProd('${p.id}')`)).join('');
+  } else {
+    clickedBtn&&clickedBtn.classList.add('active');
+    filterTeamProducts(teamKey);
+  }
+}
+
+function filterTeamProducts(teamKey){
+  const t=TEAMS[teamKey];
+  const list=allProducts.filter(p=>p.teamKey===teamKey);
+  document.getElementById('lp-prods-title').textContent=`חולצות ${t.name} (${list.length})`;
+  document.getElementById('lp-prods-grid').innerHTML=list.length
+    ? list.map(p=>mkCard(p,`openProd('${p.id}')`)).join('')
+    : `<div style="grid-column:1/-1;text-align:center;padding:40px 0;color:var(--muted);font-size:15px;font-weight:700;">🔜 בקרוב!</div>`;
+}
+
+// ── PRODUCT PAGE ──
+function openProd(id){
+  const p=allProducts.find(x=>x.id===id);if(!p)return;
+  curProd=p;selSz=null;
+  const bl={new:'pib-blue',retro:'pib-retro',sale:'pib-gold',special:'pib-gold'};
+  const bt={new:'חדש',retro:'רטרו',sale:'מבצע',special:'מיוחד'};
+  const imgEl=p.image?`<img src="${p.image}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none';this.nextSibling.style.display='flex'"><div class="pemoji-lg" style="display:none;background:${p.emojiColor||'#e8ecf5'}">${p.useEmoji||'⚽'}</div>`:`<div class="pemoji-lg" style="background:${p.emojiColor||'#e8ecf5'}">${p.useEmoji||'⚽'}</div>`;
+  document.getElementById('prod-content').innerHTML=`
+    <div class="prod-bc" onclick="history.back()">← <span>חזרה</span></div>
+    <div class="prod-layout">
+      <div class="prod-gal"><div class="prod-main-img">${imgEl}</div></div>
+      <div>
+        ${p.badge?`<div class="prod-info-badges"><span class="pib ${bl[p.badge]||'pib-blue'}">${bt[p.badge]||'חדש'}</span></div>`:''}
+        <h1 class="prod-name">${p.name}</h1>
+        <div class="price-block"><div><div class="price-now">${p.price} ₪</div><div class="price-info">+ 30 ₪ משלוח לכל הארץ</div></div></div>
+        <div class="szl">בחר מידה:</div>
+        <div class="szbtns" id="prodSz">${['XS','S','M','L','XL','XXL'].map(s=>`<button class="sz" onclick="pickSz('${s}',this)">${s}</button>`).join('')}</div>
+        <div class="prod-feats">
+          <div class="pf">🚚 משלוח 6-17 ימים</div>
+          <div class="pf">🔄 ניתן להחלפות</div>
+          <div class="pf">⭐ קופי 1:1</div>
+          <div class="pf">🔒 רכישה מאובטחת</div>
+        </div>
+        <div class="cta-stack">
+          <button class="btn btn-blue" style="width:100%;justify-content:center;padding:14px;font-size:15px;border-radius:9px;" onclick="addFromProd()">🛒 הוסף לעגלה</button>
+          <a href="https://api.whatsapp.com/send/?phone=972534658272" target="_blank" class="btn-wa">💬 שאל בוואטסאפ</a>
+        </div>
+        <div class="war-note">⚠️ <span>עקב המלחמה ייתכנו עיכובים 🙏</span></div>
+      </div>
+    </div>`;
+  showPage('prod');
+}
+
+function pickSz(s,btn){document.querySelectorAll('#prodSz .sz').forEach(b=>b.classList.remove('on'));btn.classList.add('on');selSz=s;}
+function addFromProd(){if(!selSz){showToast('⚠️ אנא בחר מידה');return;}addToCart(curProd,selSz);}
+
+function openSzModal(p){
+  pendProd=p;selSz=null;
+  document.getElementById('szSub').textContent=p.name+' — '+p.price+' ₪';
+  document.getElementById('szSzs').innerHTML=['XS','S','M','L','XL','XXL'].map(s=>`<button class="sz" onclick="pickMSz('${s}',this)">${s}</button>`).join('');
+  document.getElementById('szModal').classList.add('on');
+}
+function pickMSz(s,btn){document.querySelectorAll('#szSzs .sz').forEach(b=>b.classList.remove('on'));btn.classList.add('on');selSz=s;}
+function confirmAdd(){if(!selSz){showToast('⚠️ אנא בחר מידה');return;}addToCart(pendProd,selSz);closeSz();}
+function closeSz(){document.getElementById('szModal').classList.remove('on');selSz=null;}
+function closeSzOut(e){if(e.target===document.getElementById('szModal'))closeSz();}
+
+function addToCart(p,size){
+  const ex=cart.find(x=>x.id===p.id&&x.size===size);
+  if(ex)ex.qty++;else cart.push({...p,size,qty:1});
+  renderCart();showToast('✅ '+p.name+' — נוסף!');
+  if(!cartOpen)openCart();
+}
+function renderCart(){
+  const tot=cart.reduce((s,i)=>s+i.qty,0);
+  document.getElementById('cbadge').textContent=tot;
+  document.getElementById('clbl').textContent=tot>0?`עגלה (${tot})`:'עגלה';
+  document.getElementById('chsub').textContent=tot>0?tot+' פריטים':'ריקה';
+  const list=document.getElementById('cartList');
+  if(!cart.length){
+    list.innerHTML=`<div class="ces"><div class="ces-ic">🛒</div><h4 style="font-size:15px;font-weight:800;">העגלה ריקה</h4><p style="font-size:13px;color:var(--muted);">הוסף חולצות כדי להתחיל</p><button class="btn btn-blue" style="margin-top:12px;padding:10px 20px;" onclick="toggleCart()">לחנות →</button></div>`;
+  }else{
+    list.innerHTML=cart.map((item,i)=>{
+      const imgEl=item.image?`<img src="${item.image}" alt="" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none';this.nextSibling.style.display='flex'"><div class="cemoji" style="display:none;background:${item.emojiColor||'#e8ecf5'}">${item.useEmoji||'⚽'}</div>`:`<div class="cemoji" style="background:${item.emojiColor||'#e8ecf5'}">${item.useEmoji||'⚽'}</div>`;
+      return `<div class="citem">
+        <div class="citem-img">${imgEl}</div>
+        <div class="citem-body">
+          <div class="citem-name">${item.name}</div>
+          <div class="citem-sz">מידה: ${item.size}</div>
+          <div class="citem-bot">
+            <span class="citem-price">${item.price*item.qty} ₪</span>
+            <div class="citem-ctrl">
+              <button class="qb" onclick="cq(${i},-1)">−</button>
+              <span class="qn">${item.qty}</span>
+              <button class="qb" onclick="cq(${i},1)">+</button>
+              <button class="delbtn" onclick="cd(${i})">🗑</button>
+            </div>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+  const sub=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  document.getElementById('cfsub').textContent=sub+' ₪';
+  document.getElementById('cfship').textContent=cart.length>0?PRC.SHIP+' ₪':'—';
+  document.getElementById('cftotal').textContent=(sub+(cart.length>0?PRC.SHIP:0))+' ₪';
+}
+function cq(i,d){cart[i].qty+=d;if(cart[i].qty<=0)cart.splice(i,1);renderCart();}
+function cd(i){cart.splice(i,1);renderCart();}
+function openCart(){cartOpen=true;document.getElementById('cartDr').classList.add('on');document.getElementById('cartBg').classList.add('on');document.body.style.overflow='hidden';}
+function closeCart(){cartOpen=false;document.getElementById('cartDr').classList.remove('on');document.getElementById('cartBg').classList.remove('on');document.body.style.overflow='';}
+function toggleCart(){cartOpen?closeCart():openCart();}
+function checkout(){
+  if(!cart.length){showToast('⚠️ העגלה ריקה');return;}
+  const sub=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  const msg=`היי! רוצה להזמין:\n\n${cart.map(i=>`• ${i.name} מידה ${i.size} x${i.qty} = ${i.price*i.qty}₪`).join('\n')}\n\nסה"כ: ${sub}₪\nמשלוח: ${PRC.SHIP}₪\nסה"כ לתשלום: ${sub+PRC.SHIP}₪`;
+  window.open('https://api.whatsapp.com/send/?phone=972534658272&text='+encodeURIComponent(msg),'_blank');
+}
+function openMob(){document.getElementById('mobNav').classList.add('open');document.body.style.overflow='hidden';}
+function closeMob(){document.getElementById('mobNav').classList.remove('open');document.body.style.overflow='';}
+function closeMobOut(e){if(e.target===document.getElementById('mobNav'))closeMob();}
+function tfaq(btn){
+  const item=btn.closest('.faq-item'),isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+let tt;
+function showToast(msg){const t=document.getElementById('toast');document.getElementById('toastTxt').textContent=msg;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),3000);}
+
+// Init
+document.getElementById('bs-grid').innerHTML=bsIds.map(id=>allProducts.find(x=>x.id===id)).filter(Boolean).map(p=>mkCard(p,`openProd('${p.id}')`)).join('');
+renderCart();
+</script>
+
+</body>
+</html>
